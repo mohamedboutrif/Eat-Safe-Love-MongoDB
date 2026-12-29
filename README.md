@@ -6,7 +6,7 @@ An end-to-end MongoDB analytics project using food hygiene inspection data publi
 
 - [`eat_safe_love_analysis.mongodb.js`](eat_safe_love_analysis.mongodb.js) — MongoDB Playground script for data cleaning, indexes, and analysis queries.
 - [`eat_safe_love_mongodb_project_report.pdf`](eat_safe_love_mongodb_project_report.pdf) — project methodology, findings, charts, and interpretation.
-- `data/establishments.json` — source dataset used by the project. Put the JSON file in the repository's `data` folder.
+- `data/establishments.json` — source dataset used by the project.
 
 repository layout:
 
